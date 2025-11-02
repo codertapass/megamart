@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MegaMart</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- header section -->
+    <header class="header">
+      <div class="header-section">
+        <div class="header-left-box">
+          <img src="image/logo.png" alt="mega mart logo" />
+          <span class="heading-text">MegaMart</span>
+        </div>
+        <div class="header-right-box">
+          <input type="search" id="search" placeholder="Search..." />
+          <div class="flex">
+            <ion-icon name="person-circle-outline" class="icon"></ion-icon>
+            <span class="sign">Signup/Signin</span>
+          </div>
+          <div class="flex">
+            <ion-icon name="cart-outline" class="icon"></ion-icon>
+            <span class="sign">Cart</span>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- carousal section -->
+    <div class="carousel-container">
+      <div class="carousel">
+        <div class="carousel-track" id="carouselTrack">
+          <!-- Slide 1 -->
+          <div class="carousel-slide slide-1">
+            <div class="slide-content">
+              <p>Best Deal Online on smart watches</p>
+              <h1>SMART WEARABLE.</h1>
+              <div class="discount">UP to 80% OFF</div>
+            </div>
+            <div class="slide-image">
+              <img
+                src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=500&h=500&fit=crop"
+                alt="Smart Watch"
+              />
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-slide slide-2">
+            <div class="slide-content">
+              <p>Amazing Deals on Headphones</p>
+              <h1>PREMIUM AUDIO.</h1>
+              <div class="discount">UP to 70% OFF</div>
+            </div>
+            <div class="slide-image">
+              <img
+                src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"
+                alt="Headphones"
+              />
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-slide slide-3">
+            <div class="slide-content">
+              <p>Best Price on Laptops</p>
+              <h1>HIGH PERFORMANCE.</h1>
+              <div class="discount">UP to 60% OFF</div>
+            </div>
+            <div class="slide-image">
+              <img
+                src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500&h=500&fit=crop"
+                alt="Laptop"
+              />
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="carousel-slide slide-4">
+            <div class="slide-content">
+              <p>Special Offer on Tablets</p>
+              <h1>PORTABLE POWER.</h1>
+              <div class="discount">UP to 75% OFF</div>
+            </div>
+            <div class="slide-image">
+              <img
+                src="https://images.unsplash.com/photo-1561154464-82e9adf32764?w=500&h=500&fit=crop"
+                alt="Tablet"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation Buttons -->
+        <button class="carousel-btn prev" onclick="prevSlide()">
+          <svg viewBox="0 0 24 24">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <button class="carousel-btn next" onclick="nextSlide()">
+          <svg viewBox="0 0 24 24">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+
+        <!-- Dots Indicator -->
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div>
+    </div>
+    <!-- smartphone fetching section 👇👇👇👇 -->
+    <section class="section-smartphone">
+      <div class="smartphone-box">
+        <div class="smartphone-text-box">
+          <h2 class="heading-secondary">
+            Grab the best deals on <span class="color-text">Smartphones</span>
+          </h2>
+          <select id="smartphone">
+            <option value="#">All mobile</option>
+          </select>
+        </div>
+        <div class="smartphone-card-box"></div>
+      </div>
+    </section>
+    <!-- smartphone section end 👆👆👆👆 -->
+    <!-- daily essential section 👇👇👇 -->
+    <section class="section-daily-essential">
+      <div class="daily-essential">
+        <div class="smartphone-text-box">
+          <h2 class="heading-secondary">
+            Daily <span class="color-text">Essentials</span>
+          </h2>
+          <select id="smartphone">
+            <option value="#">All fruits</option>
+          </select>
+        </div>
+        <div class="fruit-box"></div>
+      </div>
+    </section>
+    <!-- daily essential finish 👆👆👆 -->
+    <!-- section footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-section">
+          <h2 class="footer-logo">MegaMart</h2>
+
+          <h3 class="footer-heading">Contact Us</h3>
+
+          <div class="contact-item">
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path
+                d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"
+              />
+            </svg>
+            <span>+1-202-918-2132</span>
+          </div>
+
+          <div class="contact-item">
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path
+                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+              />
+            </svg>
+            <span>+1-202-918-2132</span>
+          </div>
+
+          <h3 class="footer-heading download-heading">Download App</h3>
+          <div class="app-buttons">
+            <img
+              src="image/appstore.png"
+              alt="Download on App Store"
+              class="app-badge"
+            />
+            <img
+              src="image/pngegg.png"
+              alt="Get it on Google Play"
+              class="play-badge"
+            />
+          </div>
+        </div>
+
+        <!-- Most Popular Categories -->
+        <div class="footer-section">
+          <h3 class="footer-title">Most Popular Categories</h3>
+          <ul class="footer-list">
+            <li><a href="#">Staples</a></li>
+            <li><a href="#">Beverages</a></li>
+            <li><a href="#">Personal Care</a></li>
+            <li><a href="#">Home Care</a></li>
+            <li><a href="#">Baby Care</a></li>
+            <li><a href="#">Vegetables & Fruits</a></li>
+            <li><a href="#">Snacks & Foods</a></li>
+            <li><a href="#">Dairy & Bakery</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Services -->
+        <div class="footer-section">
+          <h3 class="footer-title">Customer Services</h3>
+          <ul class="footer-list">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">E-waste Policy</a></li>
+            <li><a href="#">Cancellation & Return Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-copyright">
+        © 2025 All rights reserved. Skyyskill Academy.
+      </div>
+    </footer>
+    <!-- section footer end -->
+    <script src="script.js"></script>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
